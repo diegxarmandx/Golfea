@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Golfea Dev",
+    "slug": "golfea-dev",
+    "version": "0.1.0",
+    "scheme": "golfea-dev",
+    "plugins": ["expo-router"],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

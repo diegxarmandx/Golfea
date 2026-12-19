@@ -4,8 +4,6 @@ Priorities: High blocks the listed milestone or release; Medium can be resolved 
 
 | ID | Category / priority | Question and recommendation | Blocks |
 |---|---|---|---|
-| Q-001 | Architecture / High | Local Supabase stack and FastAPI? Recommended for parity and no cloud dependency | M1 |
-| Q-002 | Architecture / Medium | Tooling and package managers? Proposed npm and uv | M1 |
 | Q-003 | Architecture / High | Approve detailed prototype schema and constraints | M2 |
 | Q-004 | Architecture / High | Review migration order, policies, rollback and concurrency design | M2 |
 | Q-005 | Product / Medium | Initial auth providers? Proposed email/password | M3 |
@@ -22,3 +20,12 @@ Priorities: High blocks the listed milestone or release; Medium can be resolved 
 | Q-016 | Product / Medium | Measurable commercial launch and retention thresholds | M13 |
 
 Resolve each question with founder approval where indicated, then update `DECISIONS.md` and affected documentation. Do not fabricate market or legal answers.
+
+## Resolved during M1
+
+| ID | Resolution | Decision |
+|---|---|---|
+| Q-001 | Founder approved local Supabase CLI with Docker and FastAPI | ADR-007 |
+| Q-002 | Founder approved npm and uv, with dependency lockfiles | ADR-008 |
+
+Docker availability and local port isolation are resolved and verified. No outstanding M1 blockers. M2 schema design and migration planning remain open (Q-003, Q-004).

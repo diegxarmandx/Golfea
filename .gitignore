@@ -9,6 +9,7 @@
 __pycache__/
 *.py[cod]
 .venv/
+.tools/
 venv/
 .pytest_cache/
 .mypy_cache/
@@ -17,6 +18,8 @@ venv/
 # Node and Expo
 node_modules/
 .expo/
+coverage/
+expo-env.d.ts
 dist/
 web-build/
 npm-debug.log*
@@ -24,6 +27,7 @@ npm-debug.log*
 # Local Supabase and generated data
 .supabase/
 supabase/.temp/
+supabase/signing_keys.json
 
 # Editors and operating systems
 .DS_Store
